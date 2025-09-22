@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ag3sJMc9GF0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Hairo\\Desktop\\Mag\\CmacTestApp\\CmacTestApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Hairo\\.nuget\\packages\\dorssel.security.cryptography.aesextra\\2.0.0\\dorssel.security.cryptography.aesextra.2.0.0.nupkg.sha512",
+    "C:\\Users\\Hairo\\.nuget\\packages\\system.windows.forms.datavisualization\\1.0.0-prerelease.20110.1\\system.windows.forms.datavisualization.1.0.0-prerelease.20110.1.nupkg.sha512"
+  ],
+  "logs": []
+}

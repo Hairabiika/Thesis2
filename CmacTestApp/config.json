@@ -1,0 +1,7 @@
+{
+  "MasterKey": "2B7E151628AED2A6ABF7158809CF4F3C",
+  "MacLen": 8,
+  "RotateEvery": 50,
+  "Window": 64,
+  "AttackRate": 0.1
+}

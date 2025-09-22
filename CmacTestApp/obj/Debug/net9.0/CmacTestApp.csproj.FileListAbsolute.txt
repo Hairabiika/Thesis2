@@ -1,0 +1,17 @@
+C:\Users\Hairo\Desktop\Mag\CmacTestApp\bin\Debug\net9.0\CmacTestApp.exe
+C:\Users\Hairo\Desktop\Mag\CmacTestApp\bin\Debug\net9.0\CmacTestApp.deps.json
+C:\Users\Hairo\Desktop\Mag\CmacTestApp\bin\Debug\net9.0\CmacTestApp.runtimeconfig.json
+C:\Users\Hairo\Desktop\Mag\CmacTestApp\bin\Debug\net9.0\CmacTestApp.dll
+C:\Users\Hairo\Desktop\Mag\CmacTestApp\bin\Debug\net9.0\CmacTestApp.pdb
+C:\Users\Hairo\Desktop\Mag\CmacTestApp\bin\Debug\net9.0\Dorssel.Security.Cryptography.AesExtra.dll
+C:\Users\Hairo\Desktop\Mag\CmacTestApp\obj\Debug\net9.0\CmacTestApp.csproj.AssemblyReference.cache
+C:\Users\Hairo\Desktop\Mag\CmacTestApp\obj\Debug\net9.0\CmacTestApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hairo\Desktop\Mag\CmacTestApp\obj\Debug\net9.0\CmacTestApp.AssemblyInfoInputs.cache
+C:\Users\Hairo\Desktop\Mag\CmacTestApp\obj\Debug\net9.0\CmacTestApp.AssemblyInfo.cs
+C:\Users\Hairo\Desktop\Mag\CmacTestApp\obj\Debug\net9.0\CmacTestApp.csproj.CoreCompileInputs.cache
+C:\Users\Hairo\Desktop\Mag\CmacTestApp\obj\Debug\net9.0\CmacTest.3A3958C9.Up2Date
+C:\Users\Hairo\Desktop\Mag\CmacTestApp\obj\Debug\net9.0\CmacTestApp.dll
+C:\Users\Hairo\Desktop\Mag\CmacTestApp\obj\Debug\net9.0\refint\CmacTestApp.dll
+C:\Users\Hairo\Desktop\Mag\CmacTestApp\obj\Debug\net9.0\CmacTestApp.pdb
+C:\Users\Hairo\Desktop\Mag\CmacTestApp\obj\Debug\net9.0\CmacTestApp.genruntimeconfig.cache
+C:\Users\Hairo\Desktop\Mag\CmacTestApp\obj\Debug\net9.0\ref\CmacTestApp.dll

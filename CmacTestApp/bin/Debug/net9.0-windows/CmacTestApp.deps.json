@@ -1,0 +1,57 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "CmacTestApp/1.0.0": {
+        "dependencies": {
+          "Dorssel.Security.Cryptography.AesExtra": "2.0.0",
+          "System.Windows.Forms.DataVisualization": "1.0.0-prerelease.20110.1"
+        },
+        "runtime": {
+          "CmacTestApp.dll": {}
+        }
+      },
+      "Dorssel.Security.Cryptography.AesExtra/2.0.0": {
+        "runtime": {
+          "lib/net8.0/Dorssel.Security.Cryptography.AesExtra.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.427"
+          }
+        }
+      },
+      "System.Windows.Forms.DataVisualization/1.0.0-prerelease.20110.1": {
+        "runtime": {
+          "lib/netcoreapp3.0/System.Windows.Forms.DataVisualization.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.20.11001"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CmacTestApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Dorssel.Security.Cryptography.AesExtra/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-902RDgutjrU1n6mvJHG5lwViIbjLhwMdM9z7bpdR6ejG7rG84MMUy8O4+Vwdjp4m3325ggFpykPyRMmiTW3x3g==",
+      "path": "dorssel.security.cryptography.aesextra/2.0.0",
+      "hashPath": "dorssel.security.cryptography.aesextra.2.0.0.nupkg.sha512"
+    },
+    "System.Windows.Forms.DataVisualization/1.0.0-prerelease.20110.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1EdLFl/I5QobO4shpqUNslDGWTeRbpt3pLMSkiLQYzdWBDqf44/8TM5hXMtkA8ktHU80aVZYVEuxr8vJqcB1Ig==",
+      "path": "system.windows.forms.datavisualization/1.0.0-prerelease.20110.1",
+      "hashPath": "system.windows.forms.datavisualization.1.0.0-prerelease.20110.1.nupkg.sha512"
+    }
+  }
+}
